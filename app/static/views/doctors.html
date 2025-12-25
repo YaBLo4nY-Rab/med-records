@@ -1,0 +1,31 @@
+<div class="card">
+  <div class="card-title">Врачи</div>
+  <table class="table">
+    <thead><tr><th>ID</th><th>ФИО</th><th>Специализация</th><th>Каб.</th><th>User ID</th></tr></thead>
+    <tbody id="doctorsTable"></tbody>
+  </table>
+  <div class="row">
+    <button class="btn" id="openDocModal">+ Добавить врача</button>
+  </div>
+</div>
+
+<div id="docModal" class="modal hidden" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="docModalTitle">
+    <div class="modal-header">
+      <div class="modal-title" id="docModalTitle">Новый врач</div>
+      <button class="btn-ghost" id="closeDocModal" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="grid two">
+        <div><label>ФИО*</label><input id="md_fullname" placeholder="Иванов Иван Иванович"/></div>
+        <div><label>Специализация*</label><input id="md_spec" placeholder="Терапевт"/></div>
+        <div><label>Кабинет</label><input id="md_room" placeholder="101"/></div>
+        <div><label>User ID (необязательно)</label><input id="md_user" type="number" placeholder="ID пользователя"/></div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="btnCreateDoctor">Создать</button>
+        <div id="md_status" class="status muted"></div>
+      </div>
+    </div>
+  </div>
+</div>

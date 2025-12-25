@@ -1,0 +1,17 @@
+<div class="card">
+  <div class="card-title">Оплата</div>
+  <div class="grid three">
+    <div>
+      <label>Приём</label>
+      <select id="pay_app"></select>
+    </div>
+    <div>
+      <label>Сумма, ₽</label>
+      <input id="pay_amount" type="number" min="1" step="0.01" />
+    </div>
+  </div>
+  <div class="row">
+    <button id="btnPay" class="btn">Оплатить</button>
+    <div id="payStatus" class="status muted"></div>
+  </div>
+</div>

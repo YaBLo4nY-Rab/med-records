@@ -1,0 +1,44 @@
+<div class="card">
+  <div class="card-title">Профиль пациента</div>
+  <p id="patientProfileHint" class="muted">Загрузка…</p>
+
+  <div class="grid two">
+    <div><label>ФИО*</label><input id="pf_fullname" placeholder="Иван Иванов"/></div>
+    <div><label>Дата рождения*</label><input id="pf_birth" type="date"/></div>
+    <div><label>Телефон</label><input id="pf_phone" placeholder="+7 ..."/></div>
+    <div><label>Полис</label><input id="pf_policy" placeholder="№ полиса"/></div>
+
+    <div>
+      <label>Пол</label>
+      <select id="pf_gender">
+        <option value="">—</option>
+        <option value="male">Мужской</option>
+        <option value="female">Женский</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Группа крови</label>
+      <select id="pf_blood">
+        <option value="">—</option>
+        <option value="O-">O− (I−)</option>
+        <option value="O+">O+ (I+)</option>
+        <option value="A-">A− (II−)</option>
+        <option value="A+">A+ (II+)</option>
+        <option value="B-">B− (III−)</option>
+        <option value="B+">B+ (III+)</option>
+        <option value="AB-">AB− (IV−)</option>
+        <option value="AB+">AB+ (IV+)</option>
+      </select>
+    </div>
+
+    <div class="wide"><label>Аллергии</label><input id="pf_allergies" placeholder="пыльца; цитрусы"/></div>
+    <div class="wide"><label>Хронические заболевания</label><input id="pf_chronic" placeholder=""/></div>
+  </div>
+
+  <div class="row">
+    <button id="btnSaveProfile" class="btn">Сохранить профиль</button>
+    <span id="ageOut" class="muted"></span>
+    <span id="profileStatus" class="status muted"></span>
+  </div>
+</div>

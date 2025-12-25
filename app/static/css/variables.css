@@ -1,0 +1,21 @@
+:root{
+  --bg:#1b2029;
+  --panel:#232934;
+  --panel-2:#293240;
+  --border:#3a4558;
+  --text:#e7eaf0;
+  --muted:#aab3c2;
+
+  --primary:#4da3ff;
+  --primary-600:#61adff;
+  --primary-700:#72b5ff;
+  --primary-contrast:#0b1220;
+
+  --success:#4cc38a;
+  --error:#ff6b6b;
+  --warn:#ffb454;
+
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --radius:12px;
+  --shadow:0 8px 24px rgba(0,0,0,.25);
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Вход / Регистрация — Medical Records</title>
+  <link rel="stylesheet" href="/static/css/variables.css">
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/auth.css">
+  <style>
+    .oauth-divider{display:flex;align-items:center;gap:8px;margin:12px 0;color:var(--muted);}
+    .oauth-divider::before,.oauth-divider::after{content:"";flex:1;height:1px;background:var(--border);}
+    .btn-google{
+      width:100%;display:flex;align-items:center;justify-content:center;gap:8px;
+      border:1px solid var(--border);border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer;
+    }
+    .btn-google:hover{background:#fafafa}
+    .btn-google img{width:18px;height:18px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="title">Medical Records</h1>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="login">Вход</button>
+      <button class="tab" data-tab="register">Регистрация</button>
+    </div>
+
+    <!-- Вход -->
+    <div class="card" id="view-login">
+      <div class="grid">
+        <div>
+          <label>Email</label>
+          <input id="login_email" type="email" placeholder="user@example.com" autocomplete="username" />
+        </div>
+        <div>
+          <label>Пароль</label>
+          <div class="password">
+            <input id="login_password" type="password" placeholder="********" autocomplete="current-password" />
+            <button class="peek" type="button" data-peek="#login_password">👁</button>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button id="btnLogin" class="btn">Войти</button>
+        <div id="loginStatus" class="status muted"></div>
+      </div>
+
+      <div class="oauth-divider">или</div>
+      <button id="btnGoogle" class="btn-google" type="button">
+        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="">
+        Войти через Google
+      </button>
+      <div id="googleStatus" class="status muted" style="margin-top:8px"></div>
+    </div>
+
+    <!-- Регистрация -->
+    <div class="card hidden" id="view-register">
+      <div class="grid">
+        <div>
+          <label>Email</label>
+          <input id="reg_email" type="email" placeholder="user@example.com" autocomplete="username" />
+        </div>
+        <div>
+          <label>Пароль (мин. 8, буквы и цифры)</label>
+          <div class="password">
+            <input id="reg_password" type="password" placeholder="********" autocomplete="new-password" />
+            <button class="peek" type="button" data-peek="#reg_password">👁</button>
+          </div>
+        </div>
+        <div>
+          <label>Повтор пароля</label>
+          <div class="password">
+            <input id="reg_password2" type="password" placeholder="********" autocomplete="new-password" />
+            <button class="peek" type="button" data-peek="#reg_password2">👁</button>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button id="btnRegister" class="btn">Зарегистрироваться</button>
+        <div id="regStatus" class="status muted"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/auth.js"></script>
+</body>
+</html>

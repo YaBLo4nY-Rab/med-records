@@ -1,0 +1,19 @@
+<div class="card">
+  <div class="card-title">Медкарты (админ)</div>
+  <div class="grid two">
+    <div>
+      <table class="table">
+        <thead><tr><th>Patient ID</th><th>ФИО</th><th>Обновлено</th></tr></thead>
+        <tbody id="medcardsTable"></tbody>
+      </table>
+    </div>
+    <div>
+      <div class="muted" id="medcardsEditorMeta">—</div>
+      <textarea id="medcardsEditor" rows="18" style="width:100%; font-family: var(--mono);"></textarea>
+      <div class="row">
+        <button class="btn" id="btnAdminSaveMedcard">Сохранить</button>
+        <div id="medcardsEditorStatus" class="status muted"></div>
+      </div>
+    </div>
+  </div>
+</div>

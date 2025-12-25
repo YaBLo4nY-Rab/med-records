@@ -1,0 +1,29 @@
+<!-- app/static/views/book.html -->
+<div class="card">
+  <div class="card-title">Запись на приём</div>
+
+  <div class="grid three" style="margin-bottom:12px">
+    <div>
+      <label>Врач</label>
+      <select id="bk_doctor"></select>
+    </div>
+    <div>
+      <label>Дата</label>
+      <input id="bk_date" type="date">
+    </div>
+    <div>
+      <label>Время</label>
+      <input id="bk_time" type="time" placeholder="—:—">
+    </div>
+  </div>
+
+  <div id="slotGrid" class="slot-grid" style="display:grid;grid-template-columns:repeat(6,minmax(120px,1fr));gap:10px;margin-top:8px"></div>
+
+  <div class="row" style="margin-top:10px; align-items:center">
+    <div class="muted" id="slotInfo">—</div>
+    <div style="margin-left:auto; display:flex; gap:8px; align-items:center">
+      <button id="btnBook" class="btn btn-primary">Записаться</button>
+      <div id="bookStatus" class="status muted"></div>
+    </div>
+  </div>
+</div>

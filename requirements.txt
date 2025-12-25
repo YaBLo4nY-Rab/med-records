@@ -1,0 +1,17 @@
+pydantic>=2.11,<2.12
+fastapi==0.115.2
+uvicorn[standard]==0.30.6
+SQLAlchemy==2.0.36
+asyncpg==0.29.0
+alembic==1.13.2
+python-dotenv==1.0.1
+python-jose==3.3.0
+python-multipart==0.0.20
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
+redis==5.0.8
+motor==3.6.0
+strawberry-graphql==0.284.1
+email-validator
+google-auth==2.34.0
+requests==2.32.3

@@ -1,0 +1,44 @@
+<!-- app/static/views/medcard.html -->
+<div class="card">
+  <div class="card-title">Медкарта (мой профиль)</div>
+
+  <div class="muted" style="margin-bottom:8px">
+    Заполняйте поля. Для дополнительных значений используйте кнопку «+» над списком. Для удаления строки — «–» справа.
+    Данные автоматически сохраняются (с небольшой задержкой), также есть ручная кнопка «Сохранить».
+  </div>
+
+  <form id="medcardForm">
+    <div class="grid two">
+      <div class="repeater" data-key="diagnoses">
+        <label>Диагнозы</label>
+        <div class="items"></div>
+      </div>
+      <div class="repeater" data-key="symptoms">
+        <label>Жалобы / симптомы</label>
+        <div class="items"></div>
+      </div>
+      <div class="repeater" data-key="allergies">
+        <label>Аллергии</label>
+        <div class="items"></div>
+      </div>
+      <div class="repeater" data-key="medications">
+        <label>Лекарства</label>
+        <div class="items"></div>
+      </div>
+      <div class="repeater" data-key="surgeries">
+        <label>Операции и процедуры</label>
+        <div class="items"></div>
+      </div>
+    </div>
+
+    <label style="margin-top:10px; display:block">Заметки</label>
+    <textarea id="notes" rows="4" style="width:100%"></textarea>
+  </form>
+
+  <div class="row" style="margin-top:10px">
+    <button id="btnLoadMedcard" class="btn-ghost">Загрузить</button>
+    <button id="btnSaveMedcard" class="btn">Сохранить</button>
+    <div id="medcardStatus" class="status muted"></div>
+    <div id="medcardMeta" class="status muted" style="margin-left:auto"></div>
+  </div>
+</div>

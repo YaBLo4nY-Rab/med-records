@@ -1,0 +1,31 @@
+.layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+
+.sidebar{
+  background:linear-gradient(180deg, var(--panel), var(--panel-2));
+  border-right:1px solid var(--border);
+  padding:14px;
+  display:flex;flex-direction:column;gap:10px;
+}
+
+.brand{font-weight:800;letter-spacing:.2px;margin-bottom:6px}
+.menu{display:flex;flex-direction:column;gap:6px}
+.menu .item{
+  padding:.55rem .75rem;border-radius:10px;cursor:pointer;
+  color:var(--text);text-decoration:none;display:block;
+}
+.menu .item.active, .menu .item:hover{
+  background:rgba(255,255,255,.05);
+  border:1px solid var(--border);
+}
+
+.sidebar .bottom{margin-top:auto}
+
+.content{padding:18px}
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;margin-bottom:12px
+}
+.hello .role{
+  margin-left:8px;color:var(--muted);font-weight:500;background:var(--panel-2);
+  border:1px solid var(--border);padding:.1rem .5rem;border-radius:999px
+}
+.view-host{display:block}

@@ -1,0 +1,78 @@
+<!-- app/static/views/graphql.html -->
+<div class="card">
+  <div class="card-title">GraphQL — фильтры и выборки</div>
+
+  <div class="grid four" style="gap:12px">
+    <div>
+      <label>Диагнозы (через запятую, регистронезависимо)</label>
+      <input id="gql_diagnoses" placeholder="ОРВИ, гастрит">
+    </div>
+    <div>
+      <label>ID врача (целое, опционально)</label>
+      <input id="gql_doctor" inputmode="numeric" placeholder="Например: 2">
+    </div>
+    <div>
+      <label>Сортировка</label>
+      <select id="gql_order">
+        <option value="ID_ASC">ID_ASC (id 1→N)</option>
+        <option value="ID_DESC">ID_DESC (id N→1)</option>
+        <option value="NAME_ASC">NAME_ASC (имя A→Я)</option>
+        <option value="NAME_DESC">NAME_DESC (имя Я→A)</option>
+      </select>
+    </div>
+    <div>
+      <label>Limit</label>
+      <input id="gql_limit" type="number" value="50" min="1" max="500">
+    </div>
+    <div>
+      <label>Offset</label>
+      <input id="gql_offset" type="number" value="0" min="0">
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:12px; gap:8px; align-items:center">
+    <button id="btnRunGql" class="btn btn-primary">Найти пациентов</button>
+    <button id="btnShowQuery" class="btn btn-primary">Показать GQL-запрос</button>
+    <div id="gqlStatus" class="status muted" style="margin-left:auto"></div>
+  </div>
+
+  <div class="subcard" style="margin-top:12px">
+    <div class="subcard-title">Результат — пациенты</div>
+    <table class="table">
+      <thead><tr><th>ID</th><th>ФИО</th></tr></thead>
+      <tbody id="gqlTable"></tbody>
+    </table>
+  </div>
+
+  <div class="subcard" style="margin-top:12px">
+    <div class="subcard-title">Какой запрос отправляется</div>
+    <pre id="gqlQueryOut" style="white-space:pre-wrap"></pre>
+  </div>
+</div>
+
+<div class="card" style="margin-top:16px">
+  <div class="card-title">GraphQL — врач по ID</div>
+  <div class="grid two" style="gap:12px">
+    <div>
+      <label>ID врача</label>
+      <input id="doc_id" inputmode="numeric" placeholder="Например: 1">
+    </div>
+  </div>
+  <div class="row" style="margin-top:12px; gap:8px; align-items:center">
+    <button id="btnRunDoctor" class="btn">Показать врача</button>
+    <div id="docStatus" class="status muted" style="margin-left:auto"></div>
+  </div>
+
+  <div class="subcard" style="margin-top:12px">
+    <div class="subcard-title">Результат — врач</div>
+    <table class="table">
+      <thead><tr><th>ID</th><th>ФИО</th><th>Специализация</th><th>Каб.</th></tr></thead>
+      <tbody id="doctorTable"></tbody>
+    </table>
+  </div>
+
+  <div class="subcard" style="margin-top:12px">
+    <div class="subcard-title">Какой запрос отправляется</div>
+    <pre id="docQueryOut" style="white-space:pre-wrap"></pre>
+  </div>
+</div>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Medical Records — Панель</title>
+
+  <link rel="stylesheet" href="/static/css/variables.css">
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/layout.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">Medical Records</div>
+    <nav class="menu" id="menu"></nav>
+    <div class="bottom">
+      <button id="logoutBtn" class="btn-ghost">Выйти</button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <header class="topbar">
+      <div class="hello">
+        <span id="helloName">Загрузка…</span>
+        <span class="role" id="helloRole"></span>
+      </div>
+    </header>
+
+    <div id="app" class="view-host" role="region" aria-live="polite"></div>
+  </main>
+</div>
+
+<script type="module">
+  import { bootstrap } from '/static/js/app.js';
+  bootstrap();
+</script>
+
+<script type="module" src="/static/js/graphql-bind.js"></script>
+</body>
+</html>
